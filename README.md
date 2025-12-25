@@ -1,0 +1,1 @@
+# awesome-stem-competitions
