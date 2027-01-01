@@ -45,6 +45,7 @@ graph TD
 
 * **VEX Robotics**: The world's largest robotics competition. [Official Site](https://www.vexrobotics.com/)
 * **FRC (FIRST Robotics Competition)**: High-school level industrial-scale robotics. [Official Site](https://www.firstinspires.org/robotics/frc)
+* **BotsTest AI Lab**: Free browser 3D robotics simulation lab for practicing control & robotics tasks (74 robot models, 41 tiered tasks, no installation). [Live Workbench](https://ai.botstest.com/)
 
 ---
 
